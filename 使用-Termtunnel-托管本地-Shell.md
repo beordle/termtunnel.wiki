@@ -16,3 +16,5 @@ fi
 ```
 
 不过当前存在副作用：当本机作为 ssh server 时的会话将不能正常使用 termtunnel，会导致 termtunnel 嵌套。
+
+额外好处？ 可以给 Ubuntu 默认终端增加图形化的文件上传能力。
